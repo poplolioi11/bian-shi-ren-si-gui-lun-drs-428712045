@@ -1,0 +1,83 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "辨世人祀鬼論（哈佛燕京圖書館 DRS 428712045，約 1840 年代印本）轉錄 / Bian shi ren si gui lun: Transcription",
+  "message": "If you use this dataset, cite this version and the source copy.",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24782887",
+  "repository-code": "https://github.com/poplolioi11/bian-shi-ren-si-gui-lun-drs-428712045",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 1 source frames and 30 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
+  "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "民間信仰",
+    "Folk Religion",
+    "Chinese Christian tracts",
+    "華文基督教小冊",
+    "Missionary printing",
+    "傳教出版",
+    "Religious polemics",
+    "宗教論辯",
+    "辨世人祀鬼論",
+    "Bian shi ren si gui lun",
+    "耶穌教簡要格言",
+    "Yesu jiao jianyao geyan",
+    "廈門",
+    "Xiamen",
+    "1840年代(館目著錄)",
+    "1840s (as catalogued)",
+    "華文基督教印件",
+    "Chinese-language Christian print",
+    "論說",
+    "Discursive tract",
+    "在厦刊送",
+    "Zai Xia kan song",
+    "造物上帝",
+    "Zaowu Shangdi (Creator God)",
+    "祀鬼",
+    "Sacrifice to ghosts (si gui)",
+    "賜福降禍",
+    "Bestowing blessing and sending calamity",
+    "焚香叩拜",
+    "Incense burning and kowtowing",
+    "祭祀批評",
+    "Critique of ritual offerings",
+    "悔改",
+    "Repentance",
+    "耶穌救罪",
+    "Jesus' salvation from sin",
+    "直排右至左版式",
+    "Vertical right-to-left layout",
+    "轉錄資料集",
+    "Transcription dataset",
+    "華人民間信仰",
+    "Chinese folk religion",
+    "傳教印刷",
+    "論說小冊"
+  ],
+  "doi": "10.5281/zenodo.24782887",
+  "references": [
+    {
+      "type": "dataset",
+      "title": "辨世人祀鬼論(DRS 428712045) / Bian shi ren si gui lun: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24450493"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# 辨世人祀鬼論（DRS 428712045） / Bian shi ren si gui lun: Transcription Dataset
+# 辨世人祀鬼論(哈佛燕京圖書館 DRS 428712045,約 1840 年代印本)轉錄 / Bian shi ren si gui lun: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428712045，索書號 TA 1978.9/99。館目著錄約 1840 年代於廈門刊行，確切刊年未明，作者不詳。 [館目](https://id.lib.harvard.edu/alma/990081348420203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_428712045_%E8%BE%A8%E4%B8%96%E4%BA%BA%E7%A5%80%E9%AC%BC%E8%AB%96.pdf&oldid=1293876580) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428712045)
 
@@ -34,3 +34,13 @@ Claude 另看 p001 的兩張隔離裁片。第 10 正文欄（p001-r006）裁片
 曲宸宇（Chu, Chen-Yu）。2026。辨世人祀鬼論（DRS 428712045） / Bian shi ren si gui lun: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/bian-shi-ren-si-gui-lun-drs-428712045/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24450493) · [系列 DOI](https://doi.org/10.5281/zenodo.24450492)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 1 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/bian-shi-ren-si-gui-lun-drs-428712045/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
